@@ -1,0 +1,3 @@
+[submodule "agent-spec-generator"]
+	path = agent-spec-generator
+	url = https://github.com/jbj87/agent-behavior.git
